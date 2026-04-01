@@ -1,0 +1,6 @@
+@TaskOne.Web_HostAddress = http://localhost:5197
+
+GET {{TaskOne.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

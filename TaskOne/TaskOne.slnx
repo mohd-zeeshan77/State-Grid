@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TaskOne.Core/TaskOne.Core.csproj" />
+  <Project Path="TaskOne.Persistence/TaskOne.Persistence.csproj" />
+  <Project Path="TaskOne.Services/TaskOne.Services.csproj" />
+  <Project Path="TaskOne.Web/TaskOne.Web.csproj" />
+</Solution>
